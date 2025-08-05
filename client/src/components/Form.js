@@ -4,7 +4,7 @@ import FormInfo from './FormInfo';
 import HomePage from './HomePage';
 import Formcontact from './Formcontact';
 import '../App.css'
-const Api = 'http://localhost:5000/submit-form'
+const Api = 'https://multi-step-form-mern.onrender.com'
 
 function Form() {  
   const [page, setPage] = useState(0);
@@ -70,7 +70,7 @@ function Form() {
          {PageDisplay()} 
         </div>
         <div className='footer'>
-        <button disabled={page == 0}
+        <button disabled={page === 0}
          onClick={() => {setPage((currPage) => currPage - 1)}}
         >Prev step</button>
         <button

@@ -1,4 +1,3 @@
-import React, { useState } from 'react'
 import '../App.css'
 import './Header.css'
 import Header from './Header'
